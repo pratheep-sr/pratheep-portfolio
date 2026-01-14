@@ -388,7 +388,7 @@ body.dark-mode .hireMe-svg-side {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    color: var(--3, #838485);
+    color: white;
     font-size: 16px;
     font-weight: 500;
     line-height: 24px;
